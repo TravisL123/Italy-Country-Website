@@ -1,0 +1,19 @@
+.banner{
+  background-color:blue;
+  color:white;
+}
+
+
+nav a{
+  color:black;
+  margin:0 10px 0 10px;
+  display:inline-block;
+  width:20%;
+  text-align:center;
+  padding:5px;
+}
+
+
+nav a{
+    text-decoration:none;
+}
