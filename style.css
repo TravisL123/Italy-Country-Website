@@ -120,3 +120,12 @@ hr{
   border:solid 1px black;
   margin:20px;
 }
+
+
+.left{
+  border-radius: 95px;
+  padding: 20px;
+  width: 200px;
+  height: 700px;
+}
+
