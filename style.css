@@ -122,6 +122,30 @@ hr{
 }
 
 
+
+
+.left3{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+
+.center3{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+.right3{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+
+
+
 .left{
   border-radius: 95px;
   padding: 20px;
@@ -158,9 +182,36 @@ hr{
   height: 700px;
 }
 
-.left{
+.right2{
   border-radius: 95px;
   padding: 20px;
   width: 200px;
   height: 700px;
+}
+
+
+
+.left3{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.center3{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.right3{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.wow{
+  font-size:50px;
 }
