@@ -145,6 +145,26 @@ hr{
 }
 
 
+.left4{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+
+.center4{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+.right4{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+
 
 .left{
   border-radius: 95px;
@@ -214,4 +234,32 @@ hr{
 
 .wow{
   font-size:50px;
+}
+
+
+
+.left4{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.center4{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.right4{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.video{
+  display:flex;
+  text-align:center;
 }
