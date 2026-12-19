@@ -32,8 +32,6 @@ nav a:hover{
  background-color:rgb(30, 145, 90);
 }
 
-
-
 .left2:hover{
  background-color:green;
 }
@@ -45,7 +43,6 @@ nav a:hover{
 .right2:hover{
  background-color:red;
 }
-
 
 .left3:hover{
  background-color:rgb(231, 180, 54);
@@ -87,6 +84,32 @@ nav a:hover{
  background-color:rgb(45, 175, 121);
 }
 
+
+
+.left10:hover{
+ background-color:rgb(184, 7, 7);
+}
+
+.center10:hover{
+ background-color:rgb(184, 7, 7);
+}
+
+.right10:hover{
+ background-color:rgb(184, 7, 7);
+}
+
+
+.left11:hover{
+ background-color:rgb(23, 205, 196);
+}
+
+.center11:hover{
+ background-color:rgb(23, 205, 196);
+}
+
+.right11:hover{
+ background-color:rgb(23, 205, 196);
+}
 
 h1{
   font-size:70px;
@@ -336,22 +359,21 @@ hr{
   background-color:rgb(24, 214, 110);
 }
 
-
-.left9{
+.left10{
   border-radius: 95px;
   padding: 20px;
   width: 700px;
   height: 700px;
 }
 
-.center9{
+.center10{
   border-radius: 95px;
   padding: 20px;
   width: 700px;
   height: 700px;
 }
 
-.right9{
+.right10{
   border-radius: 95px;
   padding: 20px;
   width: 700px;
@@ -378,6 +400,29 @@ hr{
   margin:20px;
 }
 
+.banner6{
+  background-color:rgb(233, 229, 130);
+}
+
+.left10{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+
+.center10{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+.right10{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
 
 .left9{
   font-size:20px;
@@ -399,6 +444,69 @@ hr{
   margin:20px;
 }
 
-.banner6{
-  background-color:rgb(233, 229, 130);
+.left9{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.center9{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.right9{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+
+.left11{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+
+.center11{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+.right11{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+
+.left11{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.center11{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.right11{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.banner67{
+  background-color:rgb(58, 140, 222);
 }
