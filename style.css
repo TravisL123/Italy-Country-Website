@@ -20,6 +20,74 @@ nav a:hover{
   color:#1B365D!important;
 }
 
+.left:hover{
+ background-color:rgb(30, 145, 90);
+}
+
+.center:hover{
+ background-color:rgb(30, 145, 90);
+}
+
+.right:hover{
+ background-color:rgb(30, 145, 90);
+}
+
+
+
+.left2:hover{
+ background-color:green;
+}
+
+.center2:hover{
+ background-color:white;
+}
+
+.right2:hover{
+ background-color:red;
+}
+
+
+.left3:hover{
+ background-color:rgb(231, 180, 54);
+}
+
+.center3:hover{
+ background-color:rgb(252, 199, 38);
+}
+
+.right3:hover{
+ background-color:rgb(255, 196, 47);
+}
+
+
+
+.left4:hover{
+ background-color:rgb(234, 108, 30);
+}
+
+.center4:hover{
+ background-color:rgb(63, 165, 104);
+}
+
+.right4:hover{
+ background-color:rgb(68, 210, 33);
+}
+
+
+
+.left9:hover{
+ background-color:rgb(45, 175, 121);
+}
+
+.center9:hover{
+ background-color:rgb(45, 175, 121);
+}
+
+.right9:hover{
+ background-color:rgb(45, 175, 121);
+}
+
+
 h1{
   font-size:70px;
   color:#1B365D;
@@ -265,5 +333,72 @@ hr{
 }
 
 .banner5{
-  background-color:azure;
+  background-color:rgb(24, 214, 110);
+}
+
+
+.left9{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.center9{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.right9{
+  border-radius: 95px;
+  padding: 20px;
+  width: 700px;
+  height: 700px;
+}
+
+.left3{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+
+.center3{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+.right3{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+
+
+.left9{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+
+.center9{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+.right9{
+  font-size:20px;
+  font-family:Work sans;
+  border:solid 1px black;
+  margin:20px;
+}
+
+.banner6{
+  background-color:rgb(233, 229, 130);
 }
